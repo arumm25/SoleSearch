@@ -1,0 +1,46 @@
+{
+    "project": "SoleSearch",
+    "notebook": "02_text_preprocessing_and_lexical_retrieval",
+    "title": "Text Preprocessing, Boolean Retrieval and BM25",
+    "dataset_source": "Fashion Product Images Small - Kaggle",
+    "total_products": 9222,
+    "total_columns": 18,
+    "unique_product_ids": 9222,
+    "total_indexed_terms": 2399,
+    "total_postings": 63399,
+    "total_token_occurrences": 63668,
+    "bm25_configuration": {
+        "k1": 1.5,
+        "b": 0.75,
+        "average_document_length": 6.90392539579267
+    },
+    "retrieval_methods": [
+        "Boolean Retrieval",
+        "BM25 Retrieval"
+    ],
+    "edge_case_test_categories": 11,
+    "validation_status": "completed",
+    "artifacts": {
+        "shoes_corpus_processed.csv": {
+            "size_bytes": 3814977,
+            "size_mb": 3.638,
+            "sha256": "81e1e2beec1e3c50622cae0f061203cc559732a3907518c2cf92c98b8298c5ef"
+        },
+        "inverted_index.pkl": {
+            "size_bytes": 494240,
+            "size_mb": 0.471,
+            "sha256": "43c8bcb9c60a566d87e8292ad61be58e0af1d5fc165f4dab6983d609b2d44d21"
+        },
+        "bm25_index.pkl": {
+            "size_bytes": 149065,
+            "size_mb": 0.142,
+            "sha256": "d795c4d222855aadd65dc7d6d746172b565c9b87eb5d0fe56f82b6d02edec8d9"
+        },
+        "document_metadata.pkl": {
+            "size_bytes": 672886,
+            "size_mb": 0.642,
+            "sha256": "2476db56893ce192112e52f85ffb066ef0b0d5e055fd300dd565ded707ad1813"
+        }
+    },
+    "created_at": "2026-12-14T17:37:30.286796"
+}

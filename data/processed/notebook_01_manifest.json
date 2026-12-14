@@ -1,0 +1,30 @@
+{
+    "project": "SoleSearch",
+    "notebook": "01_dataset_preparation",
+    "title": "Dataset Preparation and Corpus Construction",
+    "dataset_source": "Fashion Product Images Small - Kaggle",
+    "total_products": 9222,
+    "total_columns": 12,
+    "total_unique_ids": 9222,
+    "total_documents": 9222,
+    "total_image_references": 9222,
+    "corpus_file": "shoes_corpus.csv",
+    "corpus_size_mb": 1.95,
+    "sha256": "ee084feb4dd4fe82bf515ca43be9076c7176cf3885f55f2eb9f91359694fd9e5",
+    "columns": [
+        "id",
+        "gender",
+        "masterCategory",
+        "subCategory",
+        "articleType",
+        "baseColour",
+        "season",
+        "year",
+        "usage",
+        "productDisplayName",
+        "document_raw",
+        "image_filename"
+    ],
+    "status": "completed",
+    "created_at": "2026-12-14T09:16:44.366917"
+}
